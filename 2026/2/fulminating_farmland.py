@@ -2,7 +2,7 @@ with open("./2026/2/input/input.txt", "r", encoding="utf-8") as file:
     content = file.read()
 
 path = "roygbv"
-curr = 'r'
+curr = content[0]
 distance = 0
 
 for char in content:
